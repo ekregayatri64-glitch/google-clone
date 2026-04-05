@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Google Clone</title>
+<link rel="stylesheet" href="style.css">
+<link href="https://fonts.googleapis.com/css2?family=Roboto&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<div class="container">
+
+    <!-- Logo -->
+    <h1 class="logo">Google</h1>
+
+    <!-- Search Box -->
+    <form action="https://www.google.com/search" method="GET">
+        <div class="search-box">
+            <input type="text" name="q" placeholder="Search Google or type URL">
+            <ul id="suggestions"></ul>
+            
+        </div>
+
+        <!-- Buttons -->
+        <div class="buttons">
+            <button type="submit">Google Search</button>
+            <button type="button" onclick="lucky()">I'm Feeling Lucky</button>
+            <button type="button" onclick="voiceSearch()">🎤</button>
+            <button onclick="toggleMode()">🌙 Mode</button>
+          </div>
+    </form>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
